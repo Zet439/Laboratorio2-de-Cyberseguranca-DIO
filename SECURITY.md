@@ -29,7 +29,3 @@ Não utilize os scripts para:
 ## Dados sensíveis
 
 O arquivo `log.txt` e a chave gerada são ignorados pelo Git. Se algum dado real for capturado acidentalmente, interrompa o programa, não compartilhe o arquivo e descarte-o de forma adequada.
-
-## Relato de problemas
-
-Se você identificar um risco no material, abra uma issue descrevendo o problema sem incluir credenciais, logs de teclado ou outros dados pessoais.
